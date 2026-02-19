@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.next/
+.vercel/
+
+# Environment
+.env.local
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Model files (too large for git)
+Models/
+*.safetensors
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
